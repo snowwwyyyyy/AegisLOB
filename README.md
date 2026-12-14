@@ -102,7 +102,7 @@ aegislob/
 ### Build
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/aegislob.git
+git clone https://github.com/snowwwyyyyy/aegislob.git
 cd aegislob
 
 cmake -S . -B build
